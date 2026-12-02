@@ -1,0 +1,672 @@
+{
+  "name": "Suriname",
+  "slug": "suriname",
+  "iso2": "SR",
+  "accent": "#377E3F",
+  "capital": "Paramaribo",
+  "officialName": "Republic of Suriname",
+  "tagline": "Paramaribo ministries under President Jennifer Geerlings-Simons",
+  "population": "≈630,000",
+  "departmentsOnline": 10,
+  "languages": [
+    "Dutch"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Follows the Surinamese cabinet under President Geerlings-Simons",
+    "Uses districts and resorts, including Sipaliwini and Paramaribo",
+    "Names the State Health Foundation and civil-affairs records"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "justice",
+    "natural",
+    "agriculture"
+  ],
+  "nationalFocus": "The State Health Foundation, civil-affairs identity records, and the finance ministry in Paramaribo.",
+  "geo": {
+    "levels": [
+      "District",
+      "Resort",
+      "Neighbourhood"
+    ],
+    "regions": [
+      {
+        "name": "Paramaribo",
+        "districts": [
+          {
+            "name": "Centrum",
+            "areas": [
+              "Centrum",
+              "Rainville"
+            ]
+          },
+          {
+            "name": "Blauwgrond",
+            "areas": [
+              "Blauwgrond"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wanica",
+        "districts": [
+          {
+            "name": "Lelydorp",
+            "areas": [
+              "Lelydorp"
+            ]
+          },
+          {
+            "name": "Koewarasan",
+            "areas": [
+              "Koewarasan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nickerie",
+        "districts": [
+          {
+            "name": "Nieuw-Nickerie",
+            "areas": [
+              "Nieuw-Nickerie"
+            ]
+          },
+          {
+            "name": "Wageningen",
+            "areas": [
+              "Wageningen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Commewijne",
+        "districts": [
+          {
+            "name": "Nieuw-Amsterdam",
+            "areas": [
+              "Nieuw-Amsterdam"
+            ]
+          },
+          {
+            "name": "Meerzorg",
+            "areas": [
+              "Meerzorg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marowijne",
+        "districts": [
+          {
+            "name": "Albina",
+            "areas": [
+              "Albina"
+            ]
+          },
+          {
+            "name": "Moengo",
+            "areas": [
+              "Moengo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Para",
+        "districts": [
+          {
+            "name": "Onverwacht",
+            "areas": [
+              "Onverwacht"
+            ]
+          },
+          {
+            "name": "Zanderij",
+            "areas": [
+              "Zanderij"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sipaliwini",
+        "districts": [
+          {
+            "name": "Boven-Suriname",
+            "areas": [
+              "Pokigron"
+            ]
+          },
+          {
+            "name": "Tapanahony",
+            "areas": [
+              "Drietabbetje"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brokopondo",
+        "districts": [
+          {
+            "name": "Brokopondo",
+            "areas": [
+              "Brokopondo"
+            ]
+          },
+          {
+            "name": "Brownsweg",
+            "areas": [
+              "Brownsweg"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The National Assembly elects the president, who is head of state and government and appoints the cabinet.",
+  "executive": "Checked 2 December 2026: Jennifer Geerlings-Simons of the National Democratic Party has been president of Suriname since 16 July 2025. She appoints the cabinet in Paramaribo.",
+  "repoDescription": "Citizen desk for Suriname following the Paramaribo cabinet under President Jennifer Geerlings-Simons, including public health, finance and natural resources. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://gov.sr/",
+    "https://www.dna.sr/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Public Health",
+      "icon": "HeartPulse",
+      "description": "Public health sets care policy and works with the State Health Foundation, which insures a large share of residents and civil servants.",
+      "services": [
+        {
+          "name": "State Health Foundation card",
+          "description": "State Health Foundation card is handled by Ministry of Public Health for a resident of Suriname."
+        },
+        {
+          "name": "Regional health clinic",
+          "description": "Regional health clinic is handled by Ministry of Public Health for a resident of Suriname."
+        },
+        {
+          "name": "Public-health vaccination record",
+          "description": "Public-health vaccination record is handled by Ministry of Public Health for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "State Health Foundation card does not show the applicant in Suriname",
+        "Regional health clinic was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Health record"
+      ],
+      "documentTips": [
+        "Start State Health Foundation card only after the identity document matches the spelling held by Ministry of Public Health.",
+        "Keep the receipt for Regional health clinic; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State Health Foundation card",
+          "steps": [
+            {
+              "title": "Confirm State Health Foundation card",
+              "body": "Check that Ministry of Public Health is the body that accepts State Health Foundation card for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for State Health Foundation card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit State Health Foundation card and save the reference number. Use it if you later ask about Public-health vaccination record."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Science and Culture",
+      "icon": "GraduationCap",
+      "description": "Education, science and culture cover primary and secondary schools, examinations and cultural programmes in Dutch.",
+      "services": [
+        {
+          "name": "School examination result",
+          "description": "School examination result is handled by Ministry of Education, Science and Culture for a resident of Suriname."
+        },
+        {
+          "name": "Study-finance enquiry",
+          "description": "Study-finance enquiry is handled by Ministry of Education, Science and Culture for a resident of Suriname."
+        },
+        {
+          "name": "Cultural project grant",
+          "description": "Cultural project grant is handled by Ministry of Education, Science and Culture for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "School examination result does not show the applicant in Suriname",
+        "Study-finance enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Science and Culture record"
+      ],
+      "documentTips": [
+        "Start School examination result only after the identity document matches the spelling held by Ministry of Education, Science and Culture.",
+        "Keep the receipt for Study-finance enquiry; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School examination result",
+          "steps": [
+            {
+              "title": "Confirm School examination result",
+              "body": "Check that Ministry of Education, Science and Culture is the body that accepts School examination result for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for School examination result. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit School examination result and save the reference number. Use it if you later ask about Cultural project grant."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Planning",
+      "icon": "Banknote",
+      "description": "Finance and planning run the budget and the tax directorate that residents and firms in Paramaribo file with.",
+      "services": [
+        {
+          "name": "Tax directorate filing",
+          "description": "Tax directorate filing is handled by Ministry of Finance and Planning for a resident of Suriname."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance and Planning for a resident of Suriname."
+        },
+        {
+          "name": "Budget payment reference",
+          "description": "Budget payment reference is handled by Ministry of Finance and Planning for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Tax directorate filing does not show the applicant in Suriname",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance and Planning record"
+      ],
+      "documentTips": [
+        "Start Tax directorate filing only after the identity document matches the spelling held by Ministry of Finance and Planning.",
+        "Keep the receipt for Customs declaration; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax directorate filing",
+          "steps": [
+            {
+              "title": "Confirm Tax directorate filing",
+              "body": "Check that Ministry of Finance and Planning is the body that accepts Tax directorate filing for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax directorate filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax directorate filing and save the reference number. Use it if you later ask about Budget payment reference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Police",
+      "icon": "Scale",
+      "description": "Justice and police cover the courts, the police corps and civil identification through the Central Bureau for Civil Affairs.",
+      "services": [
+        {
+          "name": "Civil-affairs identity card",
+          "description": "Civil-affairs identity card is handled by Ministry of Justice and Police for a resident of Suriname."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Justice and Police for a resident of Suriname."
+        },
+        {
+          "name": "Court case listing",
+          "description": "Court case listing is handled by Ministry of Justice and Police for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Civil-affairs identity card does not show the applicant in Suriname",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Police record"
+      ],
+      "documentTips": [
+        "Start Civil-affairs identity card only after the identity document matches the spelling held by Ministry of Justice and Police.",
+        "Keep the receipt for Police report; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil-affairs identity card",
+          "steps": [
+            {
+              "title": "Confirm Civil-affairs identity card",
+              "body": "Check that Ministry of Justice and Police is the body that accepts Civil-affairs identity card for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil-affairs identity card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil-affairs identity card and save the reference number. Use it if you later ask about Court case listing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "natural",
+      "name": "Ministry of Natural Resources",
+      "icon": "Mountain",
+      "description": "Natural resources cover mining, oil and energy concessions that dominate the Surinamese economy.",
+      "services": [
+        {
+          "name": "Mining concession query",
+          "description": "Mining concession query is handled by Ministry of Natural Resources for a resident of Suriname."
+        },
+        {
+          "name": "Oil contract pointer",
+          "description": "Oil contract pointer is handled by Ministry of Natural Resources for a resident of Suriname."
+        },
+        {
+          "name": "Energy licence query",
+          "description": "Energy licence query is handled by Ministry of Natural Resources for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Mining concession query does not show the applicant in Suriname",
+        "Oil contract pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Natural Resources record"
+      ],
+      "documentTips": [
+        "Start Mining concession query only after the identity document matches the spelling held by Ministry of Natural Resources.",
+        "Keep the receipt for Oil contract pointer; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mining concession query",
+          "steps": [
+            {
+              "title": "Confirm Mining concession query",
+              "body": "Check that Ministry of Natural Resources is the body that accepts Mining concession query for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Mining concession query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Mining concession query and save the reference number. Use it if you later ask about Energy licence query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Animal Husbandry and Fisheries",
+      "icon": "Wheat",
+      "description": "Agriculture, livestock and fisheries are one ministry, covering rice, coastal fishing and animal health.",
+      "services": [
+        {
+          "name": "Rice-sector support",
+          "description": "Rice-sector support is handled by Ministry of Agriculture, Animal Husbandry and Fisheries for a resident of Suriname."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Agriculture, Animal Husbandry and Fisheries for a resident of Suriname."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Agriculture, Animal Husbandry and Fisheries for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Rice-sector support does not show the applicant in Suriname",
+        "Fishing licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Animal Husbandry and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Rice-sector support only after the identity document matches the spelling held by Ministry of Agriculture, Animal Husbandry and Fisheries.",
+        "Keep the receipt for Fishing licence; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rice-sector support",
+          "steps": [
+            {
+              "title": "Confirm Rice-sector support",
+              "body": "Check that Ministry of Agriculture, Animal Husbandry and Fisheries is the body that accepts Rice-sector support for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Rice-sector support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Rice-sector support and save the reference number. Use it if you later ask about Animal-health certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Public Works",
+      "icon": "Bus",
+      "description": "Public works covers roads, drainage and government buildings, especially in Paramaribo and the coastal districts.",
+      "services": [
+        {
+          "name": "Road works notice",
+          "description": "Road works notice is handled by Ministry of Public Works for a resident of Suriname."
+        },
+        {
+          "name": "Drainage complaint",
+          "description": "Drainage complaint is handled by Ministry of Public Works for a resident of Suriname."
+        },
+        {
+          "name": "Building permit pointer",
+          "description": "Building permit pointer is handled by Ministry of Public Works for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Road works notice does not show the applicant in Suriname",
+        "Drainage complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Works record"
+      ],
+      "documentTips": [
+        "Start Road works notice only after the identity document matches the spelling held by Ministry of Public Works.",
+        "Keep the receipt for Drainage complaint; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road works notice",
+          "steps": [
+            {
+              "title": "Confirm Road works notice",
+              "body": "Check that Ministry of Public Works is the body that accepts Road works notice for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Road works notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Road works notice and save the reference number. Use it if you later ask about Building permit pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "regional",
+      "name": "Ministry of Regional Development",
+      "icon": "Building2",
+      "description": "Regional development supports districts and resorts in the interior, including Sipaliwini.",
+      "services": [
+        {
+          "name": "Interior district grant",
+          "description": "Interior district grant is handled by Ministry of Regional Development for a resident of Suriname."
+        },
+        {
+          "name": "Resort committee query",
+          "description": "Resort committee query is handled by Ministry of Regional Development for a resident of Suriname."
+        },
+        {
+          "name": "River-transport support",
+          "description": "River-transport support is handled by Ministry of Regional Development for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Interior district grant does not show the applicant in Suriname",
+        "Resort committee query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Regional Development record"
+      ],
+      "documentTips": [
+        "Start Interior district grant only after the identity document matches the spelling held by Ministry of Regional Development.",
+        "Keep the receipt for Resort committee query; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Interior district grant",
+          "steps": [
+            {
+              "title": "Confirm Interior district grant",
+              "body": "Check that Ministry of Regional Development is the body that accepts Interior district grant for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Interior district grant. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Interior district grant and save the reference number. Use it if you later ask about River-transport support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Affairs and Housing",
+      "icon": "HandHeart",
+      "description": "Social affairs and housing cover social support and public housing programmes. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Social support application",
+          "description": "Social support application is handled by Ministry of Social Affairs and Housing for a resident of Suriname."
+        },
+        {
+          "name": "Public housing list",
+          "description": "Public housing list is handled by Ministry of Social Affairs and Housing for a resident of Suriname."
+        },
+        {
+          "name": "Elderly allowance",
+          "description": "Elderly allowance is handled by Ministry of Social Affairs and Housing for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Social support application does not show the applicant in Suriname",
+        "Public housing list was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Affairs and Housing record"
+      ],
+      "documentTips": [
+        "Start Social support application only after the identity document matches the spelling held by Ministry of Social Affairs and Housing.",
+        "Keep the receipt for Public housing list; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social support application",
+          "steps": [
+            {
+              "title": "Confirm Social support application",
+              "body": "Check that Ministry of Social Affairs and Housing is the body that accepts Social support application for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social support application. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social support application and save the reference number. Use it if you later ask about Elderly allowance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs Surinamese missions and consular help for citizens abroad. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Suriname."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Suriname."
+        },
+        {
+          "name": "Visa information for visitors",
+          "description": "Visa information for visitors is handled by Ministry of Foreign Affairs for a resident of Suriname."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Suriname",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Suriname ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Suriname, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Visa information for visitors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
